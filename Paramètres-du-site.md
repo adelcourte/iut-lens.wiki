@@ -8,4 +8,8 @@
 * Dans les menus proposés : "ACF" -> "Restrict Color Picker Options"
 * Saisir les couleurs que vous souhaitez voir dans la palette en suivant les instructions
 
-### Favicon du site :
+### Favicon (icône présente sur l'onglet du navigateur) :
+
+* Accéder au Back Office WordPress
+* Dans les menus proposés : "Apparence" -> "Personnaliser"
+* Dans l'onglet de personnalisation : "Identité du site" -> "Icône du site" -> "Retirer"/"Changer l'image"
