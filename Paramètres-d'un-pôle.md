@@ -30,3 +30,10 @@
 * Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Description détaillée"
+
+### Diplômes proposés : 
+
+* Accéder au Back Office WordPress
+* Dans les menus proposés : "Formations" > "Pôles"
+* Sélectionnez le pôle souhaité
+* Éditez le champs "Diplômes proposés"
