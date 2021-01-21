@@ -24,7 +24,7 @@
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Description"
 
-### Description présente sur la page du pôle: 
+### Description présente sur la page du pôle : 
 
 * Accéder au Back Office WordPress
 * Dans les menus proposés : "Formations" > "Pôles"
