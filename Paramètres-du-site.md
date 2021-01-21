@@ -6,7 +6,7 @@
 
 * Accéder au Back Office WordPress
 * Dans les menus proposés : "ACF" > "Restrict Color Picker Options"
-* Saisir les couleurs que vous souhaitez voir dans la palette en suivant les instructions
+* Saisir les couleurs à voir dans la palette en suivant les instructions
 
 ### Favicon (icône présente sur l'onglet du navigateur) :
 
