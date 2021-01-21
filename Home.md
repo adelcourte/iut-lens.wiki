@@ -1,4 +1,4 @@
-# Bienvenue sur la doc officielle du thème du site de l'IUT de Lens ! (insérer bruits de foule en délire)
+# Bienvenue sur la doc officielle du thème du site de l'IUT de Lens ! [insérer bruits de foule en délire]
 
 Vous trouverez ici toutes les indications nécessaires pour pouvoir personnaliser le contenu du template IUT-Lens. Ces "tutos" sont répartis par thématiques en différentes pages sur la doc.
 
