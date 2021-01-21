@@ -6,27 +6,27 @@
 ### Couleur : 
 
 * Accéder au Back Office WordPress
-* Dans les menus proposés : "Formations" -> "Pôles"
+* Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Couleur"
 
 ### Image représentative : 
 
 * Accéder au Back Office WordPress
-* Dans les menus proposés : "Formations" -> "Pôles"
+* Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Image"
 
 ### Description présente sur les cartes de la page d'accueil : 
 
 * Accéder au Back Office WordPress
-* Dans les menus proposés : "Formations" -> "Pôles"
+* Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Description"
 
 ### Description présente sur la page du pôle: 
 
 * Accéder au Back Office WordPress
-* Dans les menus proposés : "Formations" -> "Pôles"
+* Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionnez le pôle souhaité
 * Éditez le champs "Description détaillée"
