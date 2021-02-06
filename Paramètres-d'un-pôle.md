@@ -15,7 +15,7 @@
 * Accéder au Back Office WordPress
 * Dans les menus proposés : "Formations" > "Pôles"
 * Sélectionner le pôle souhaité
-* Éditer le champs "Image"
+* Éditer le champs "Poste au sein de l'établissement" (sous "Informations supplémentaires")
 
 ### Description présente sur les cartes de la page d'accueil : 
 
